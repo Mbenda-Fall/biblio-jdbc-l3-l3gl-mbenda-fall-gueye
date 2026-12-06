@@ -1,0 +1,4 @@
+# Copier ce fichier en db.properties (non versionné) et adapter les valeurs.
+db.url=jdbc:postgresql://localhost:5432/biblio_l3
+db.user=biblio
+db.password=biblio
